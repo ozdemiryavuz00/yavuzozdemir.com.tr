@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proje — Yavuz Özdemir</title>
+  <meta name="theme-color" content="#EEECE7">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="dummy-banner" class="banner" hidden></div>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a href="index.html" class="top__brand" lang="tr">Yavuz Özdemir</a>
+      <nav class="top__nav">
+        <a href="index.html#projects"><span>01</span><span data-i18n="nav.projects"></span></a>
+        <a href="index.html#contact"><span>04</span><span data-i18n="nav.contact"></span></a>
+      </nav>
+      <div class="top__right">
+        <div class="lang" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr">TR</button><span>/</span><button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- İçerik main.js tarafından ?p=<slug> parametresine göre doldurulur -->
+  <main class="wrap case" id="case"></main>
+
+  <footer class="wrap foot">
+    <span class="mono">© <span id="year"></span> Yavuz Özdemir</span>
+    <span class="mono" id="updated"></span>
+    <a class="mono foot__top" href="#"><span data-i18n="misc.top"></span><i data-icon="arrowUp"></i></a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

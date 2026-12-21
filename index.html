@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yavuz Özdemir — SAP ABAP · PI/PO · Integration Suite</title>
+  <meta name="description" content="Yavuz Özdemir: SAP ABAP, PI/PO ve SAP Integration Suite danışmanı, takım lideri. Shell, TPAO, TOGG, Erdemir ve 30'dan fazla kurumsal müşteride SAP projeleri.">
+  <meta name="theme-color" content="#EEECE7">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Yavuz Özdemir — SAP ABAP · PI/PO · Integration Suite">
+  <meta property="og:description" content="30'dan fazla kurumsal müşteride SAP entegrasyon ve ABAP projeleri.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ozdemiryavuz00.github.io/yavuzozdemir.com.tr/">
+  <meta property="og:image" content="https://ozdemiryavuz00.github.io/yavuzozdemir.com.tr/assets/img/og.png">
+  <link rel="canonical" href="https://ozdemiryavuz00.github.io/yavuzozdemir.com.tr/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="dummy-banner" class="banner" hidden></div>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a href="#top" class="top__brand" lang="tr">Yavuz Özdemir</a>
+      <nav class="top__nav">
+        <a href="#projects"><span>01</span><span data-i18n="nav.projects"></span></a>
+        <a href="#expertise"><span>02</span><span data-i18n="nav.expertise"></span></a>
+        <a href="#experience"><span>03</span><span data-i18n="nav.experience"></span></a>
+        <a href="#contact"><span>04</span><span data-i18n="nav.contact"></span></a>
+      </nav>
+      <div class="top__right">
+        <div class="lang" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr">TR</button><span>/</span><button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="wrap hero">
+      <div class="hero__main">
+        <div class="hero__text">
+          <p class="status" id="status" hidden><i class="sq"></i><span data-i18n="hero.status"></span></p>
+          <h1 class="hero__name" lang="tr">Yavuz Özdemir</h1>
+          <p class="mono hero__headline" id="headline"></p>
+          <p class="hero__pitch" id="pitch"></p>
+          <ul class="mono hero__meta">
+            <li id="meta-company"><span data-i18n="hero.company"></span><b id="spec-company" lang="en"></b></li>
+            <li><span data-i18n="hero.location"></span><b id="spec-location"></b></li>
+          </ul>
+          <div class="actions" id="hero-actions"></div>
+          <div class="hero__clients">
+            <span class="mono" data-i18n="sections.clients"></span>
+            <div class="logos" id="wall"></div>
+          </div>
+        </div>
+        <aside class="hero__side">
+          <figure class="hero__fig">
+            <img id="portrait" alt="Yavuz Özdemir" width="422" height="422">
+            <figcaption class="mono" data-i18n="hero.figure"></figcaption>
+          </figure>
+          <div class="stats" id="stats"></div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+
+    <!-- 01 PROJELER -->
+    <section class="wrap sec" id="projects">
+      <header class="sec-head">
+        <span class="mono sec-no">01</span>
+        <h2 data-i18n="sections.projects"></h2>
+        <p class="sec-note" data-i18n="sections.projectsNote"></p>
+      </header>
+      <div class="feats" id="featured"></div>
+
+      <div class="index-top">
+        <h3 class="mono index-title" data-i18n="sections.index"></h3>
+        <div class="filters" id="filters" role="group"></div>
+      </div>
+      <div class="index-cols mono" aria-hidden="true">
+        <span data-i18n="project.code"></span>
+        <span data-i18n="project.client"></span>
+        <span data-i18n="project.scope"></span>
+        <span data-i18n="project.platform"></span>
+        <span data-i18n="project.duration"></span>
+        <span></span>
+      </div>
+      <ol class="index" id="index"></ol>
+      <div class="other" id="other"></div>
+    </section>
+
+    <!-- 02 UZMANLIK -->
+    <section class="wrap sec" id="expertise">
+      <header class="sec-head">
+        <span class="mono sec-no">02</span>
+        <h2 data-i18n="sections.expertise"></h2>
+        <p class="sec-note" data-i18n="sections.expertiseNote"></p>
+      </header>
+      <div class="xp" id="expertise-list"></div>
+    </section>
+
+    <!-- 03 DENEYİM -->
+    <section class="wrap sec" id="experience">
+      <header class="sec-head">
+        <span class="mono sec-no">03</span>
+        <h2 data-i18n="sections.experience"></h2>
+      </header>
+      <div class="exp">
+        <div class="ledger" id="ledger"></div>
+        <aside class="side">
+          <h3 class="mono side__h" data-i18n="sections.certs"></h3>
+          <div id="certs"></div>
+          <h3 class="mono side__h" data-i18n="sections.education"></h3>
+          <div id="edu"></div>
+          <h3 class="mono side__h" data-i18n="sections.languages"></h3>
+          <div id="langs"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 04 İLETİŞİM -->
+    <section class="wrap sec" id="contact">
+      <header class="sec-head">
+        <span class="mono sec-no">04</span>
+        <h2 data-i18n="sections.contact"></h2>
+      </header>
+      <div class="contact">
+        <p class="contact__title" data-i18n="sections.contactTitle"></p>
+        <div class="contact__body">
+          <p data-i18n="sections.contactBody"></p>
+          <a class="contact__mail" id="mail" hidden></a>
+          <div class="actions" id="contact-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span class="mono">© <span id="year"></span> Yavuz Özdemir</span>
+    <span class="mono" id="updated"></span>
+    <a class="mono foot__top" href="#top"><span data-i18n="misc.top"></span><i data-icon="arrowUp"></i></a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

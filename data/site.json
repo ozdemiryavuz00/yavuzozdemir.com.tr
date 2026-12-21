@@ -1,0 +1,1558 @@
+{
+  "modes": {
+    "normal": {
+      "openToWork": false,
+      "showCompanyInHero": true,
+      "pitch": {
+        "tr": "8 yılı aşkın süredir SAP ABAP geliştirme, PI/PO ve Integration Suite danışmanlığı yapıyorum. Enerji, akaryakıt, otomotiv, demir-çelik ve perakende sektörlerinde 30’dan fazla kurumsal müşteride S/4HANA, RISE ve Public Cloud projelerinde yer aldım. Bugün GoLive’da entegrasyon ekibine liderlik ediyorum.",
+        "en": "For more than 8 years I have worked as an SAP ABAP developer and PI/PO and Integration Suite consultant. I have delivered S/4HANA, RISE and Public Cloud projects for 30+ enterprise clients in energy, oil, automotive, steel and retail. Today I lead the integration team at GoLive."
+      },
+      "contactTitle": {
+        "tr": "SAP entegrasyonu üzerine konuşalım.",
+        "en": "Let's talk SAP integration."
+      },
+      "contactBody": {
+        "tr": "Entegrasyon mimarisi, PI/PO ve Integration Suite projeleri için ulaşabilirsiniz.",
+        "en": "Get in touch about integration architecture, PI/PO and Integration Suite projects."
+      }
+    }
+  },
+  "profile": {
+    "name": "Yavuz Özdemir",
+    "headline": {
+      "tr": "SAP ABAP · PI/PO · Integration Suite",
+      "en": "SAP ABAP · PI/PO · Integration Suite"
+    },
+    "title": {
+      "tr": "Takım Lideri",
+      "en": "Team Lead"
+    },
+    "company": "GoLive Yazılım A.Ş.",
+    "location": {
+      "tr": "İstanbul · Hibrit",
+      "en": "Istanbul · Hybrid"
+    },
+    "portrait": "assets/img/portrait.jpg",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/yavuz-%C3%B6zdemir-850a9810a/",
+      "email": "ozdemir.yavuz00@gmail.com",
+      "cv": "assets/cv-yavuz-ozdemir.pdf"
+    },
+    "stats": [
+      {
+        "value": "10+",
+        "label": {
+          "tr": "Yıl sektörde · stajlar dahil",
+          "en": "Years in industry · incl. internships"
+        }
+      },
+      {
+        "value": "8+",
+        "label": {
+          "tr": "Yıl SAP deneyimi",
+          "en": "Years in SAP"
+        }
+      },
+      {
+        "value": "30+",
+        "label": {
+          "tr": "Kurumsal müşteri",
+          "en": "Enterprise clients"
+        }
+      },
+      {
+        "value": "33",
+        "label": {
+          "tr": "Proje",
+          "en": "Projects"
+        }
+      }
+    ],
+    "updated": "2026-10"
+  },
+  "experience": [
+    {
+      "company": "GoLive Yazılım A.Ş.",
+      "location": {
+        "tr": "İstanbul · Hibrit",
+        "en": "Istanbul · Hybrid"
+      },
+      "roles": [
+        {
+          "title": {
+            "tr": "Takım Lideri",
+            "en": "Team Lead"
+          },
+          "start": "2024-08",
+          "end": null,
+          "note": {
+            "tr": "SAP NetWeaver, PI/PO ve Integration Suite ekibinin teknik liderliği.",
+            "en": "Technical lead of the SAP NetWeaver, PI/PO and Integration Suite team."
+          }
+        },
+        {
+          "title": {
+            "tr": "Çözüm Uzmanı",
+            "en": "Solution Expert"
+          },
+          "start": "2022-01",
+          "end": "2024-08"
+        },
+        {
+          "title": {
+            "tr": "SAP ABAP Danışmanı",
+            "en": "SAP ABAP Consultant"
+          },
+          "start": "2018-07",
+          "end": "2022-04"
+        }
+      ]
+    },
+    {
+      "company": "Proteam Bilgi Teknolojileri",
+      "location": {
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      },
+      "roles": [
+        {
+          "title": {
+            "tr": "Maximo Geliştirici",
+            "en": "Maximo Developer"
+          },
+          "start": "2017-10",
+          "end": "2018-07"
+        }
+      ]
+    },
+    {
+      "company": "DemirDöküm A.Ş.",
+      "roles": [
+        {
+          "title": {
+            "tr": "BT Stajyeri",
+            "en": "IT Intern"
+          },
+          "start": "2017-07",
+          "end": "2017-08"
+        }
+      ]
+    },
+    {
+      "company": "Volosoft",
+      "roles": [
+        {
+          "title": {
+            "tr": "Yazılım Stajyeri",
+            "en": "Software Intern"
+          },
+          "start": "2016-07",
+          "end": "2016-08"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Sakarya Üniversitesi",
+      "degree": {
+        "tr": "Bilgisayar Mühendisliği",
+        "en": "Computer Engineering"
+      },
+      "years": "2015 — 2017"
+    },
+    {
+      "school": "Instituto Politécnico da Guarda",
+      "degree": {
+        "tr": "Erasmus · Portekiz",
+        "en": "Erasmus · Portugal"
+      },
+      "years": null
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "tr": "İngilizce",
+        "en": "English"
+      },
+      "level": {
+        "tr": "Upper Intermediate",
+        "en": "Upper Intermediate"
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "name": "SAP Certified — Solution Architect — SAP BTP",
+      "issuer": "SAP",
+      "issued": "2026-08",
+      "url": null
+    },
+    {
+      "name": "SAP Certified — Integration Developer",
+      "issuer": "SAP",
+      "issued": "2026-08",
+      "url": null
+    }
+  ],
+  "expertise": [
+    {
+      "title": {
+        "tr": "ABAP",
+        "en": "ABAP"
+      },
+      "body": {
+        "tr": "Raporlar, form çıktıları, veri aktarımları ve standart süreçlere özel geliştirmeler.",
+        "en": "Reports, print forms, data transfers and enhancements to standard processes."
+      },
+      "items": [
+        "ABAP OO · ALV",
+        "BAPI · BAdI · User Exit",
+        "Smartforms · SAP Script",
+        "Adobe Forms",
+        "BSP · Web Dynpro ABAP",
+        "DDIC · Batch Input",
+        "ABAP Environment (BTP)"
+      ]
+    },
+    {
+      "title": {
+        "tr": "PI/PO",
+        "en": "PI/PO"
+      },
+      "body": {
+        "tr": "SAP ve SAP dışı sistemler arasında on-premise entegrasyon senaryoları.",
+        "en": "On-premise integration scenarios between SAP and non-SAP systems."
+      },
+      "items": [
+        "Java Mapping",
+        "XSLT Mapping · UDF",
+        "REST · SOAP",
+        "SFTP · File",
+        "JDBC · RFC",
+        "OData Provisioning",
+        "PI Dual Stack"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Integration Suite",
+        "en": "Integration Suite"
+      },
+      "body": {
+        "tr": "RISE ve Public Cloud projelerinde bulut entegrasyonu ve PI/PO’dan geçiş.",
+        "en": "Cloud integration for RISE and Public Cloud projects, and PI/PO migration."
+      },
+      "items": [
+        "Integration Flow",
+        "Groovy Script",
+        "REST · SOAP · OData",
+        "Migration Assessment",
+        "RISE with SAP",
+        "S/4HANA Public Cloud"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Modüller & Servisler",
+        "en": "Modules & Services"
+      },
+      "body": {
+        "tr": "Fonksiyonel modüllerle iç içe geliştirme ve servis yayınlama.",
+        "en": "Development close to functional modules, and service exposure."
+      },
+      "items": [
+        "IS-U · FI-CA",
+        "SD · MM · TM",
+        "SOAManager",
+        "NetWeaver Gateway",
+        "SAP BTP"
+      ]
+    }
+  ],
+  "logos": {
+    "SAP": "assets/img/logos/sap.svg",
+    "Shell": "assets/img/logos/shell.svg",
+    "TPAO": "assets/img/logos/tpao.svg",
+    "TOGG": "assets/img/logos/togg.svg",
+    "Erdemir": "assets/img/logos/erdemir.svg",
+    "Petrol Ofisi": "assets/img/logos/petrol-ofisi.png",
+    "İGDAŞ": "assets/img/logos/igdas.svg",
+    "Enerya": "assets/img/logos/enerya.svg",
+    "Demirören": "assets/img/logos/demiroren.png"
+  },
+  "clientWall": [
+    "Shell",
+    "TPAO",
+    "TOGG",
+    "Erdemir",
+    "Petrol Ofisi",
+    "İGDAŞ",
+    "Enerya",
+    "Demirören",
+    "İETT",
+    "Beymen",
+    "Kardemir",
+    "Milangaz",
+    "Alpet",
+    "ZES"
+  ],
+  "tracks": {
+    "cpi": "Integration Suite",
+    "pipo": "PI/PO",
+    "abap": "ABAP"
+  },
+  "sectors": {
+    "oil": {
+      "tr": "Petrol & Gaz",
+      "en": "Oil & Gas"
+    },
+    "energy": {
+      "tr": "Enerji",
+      "en": "Energy"
+    },
+    "transport": {
+      "tr": "Ulaşım",
+      "en": "Transport"
+    },
+    "auto": {
+      "tr": "Otomotiv",
+      "en": "Automotive"
+    },
+    "food": {
+      "tr": "Gıda",
+      "en": "Food"
+    },
+    "retail": {
+      "tr": "Perakende",
+      "en": "Retail"
+    },
+    "media": {
+      "tr": "Medya",
+      "en": "Media"
+    },
+    "steel": {
+      "tr": "Demir-Çelik",
+      "en": "Steel"
+    },
+    "steelEnergy": {
+      "tr": "Enerji & Çelik",
+      "en": "Energy & Steel"
+    },
+    "textile": {
+      "tr": "Tekstil",
+      "en": "Textile"
+    },
+    "construction": {
+      "tr": "İnşaat",
+      "en": "Construction"
+    },
+    "logistics": {
+      "tr": "Nakliye",
+      "en": "Logistics"
+    },
+    "aluminium": {
+      "tr": "Alüminyum",
+      "en": "Aluminium"
+    }
+  },
+  "works": {
+    "rest": {
+      "tag": "REST",
+      "tr": "REST servis entegrasyonları",
+      "en": "REST service integrations"
+    },
+    "soap": {
+      "tag": "SOAP",
+      "tr": "SOAP servis entegrasyonları",
+      "en": "SOAP service integrations"
+    },
+    "sftp": {
+      "tag": "SFTP",
+      "tr": "SFTP dosya bağlantıları",
+      "en": "SFTP file connections"
+    },
+    "file": {
+      "tag": "File",
+      "tr": "Dosya bağlantıları",
+      "en": "File connections"
+    },
+    "java": {
+      "tag": "Java Mapping",
+      "tr": "Java mapping geliştirme",
+      "en": "Java mapping development"
+    },
+    "xslt": {
+      "tag": "XSLT Mapping",
+      "tr": "XSLT mapping geliştirme",
+      "en": "XSLT mapping development"
+    },
+    "udf": {
+      "tag": "UDF",
+      "tr": "User-defined function (UDF) geliştirme",
+      "en": "User-defined functions (UDF)"
+    },
+    "rfc": {
+      "tag": "RFC",
+      "tr": "RFC bağlantıları",
+      "en": "RFC connections"
+    },
+    "jdbc": {
+      "tag": "JDBC",
+      "tr": "Veritabanı bağlantıları",
+      "en": "Database connections"
+    },
+    "odataprov": {
+      "tag": "OData Provisioning",
+      "tr": "OData Provisioning ile servis yayınlama",
+      "en": "Service exposure with OData Provisioning"
+    },
+    "odata": {
+      "tag": "OData",
+      "tr": "OData entegrasyonları",
+      "en": "OData integrations"
+    },
+    "groovy": {
+      "tag": "Groovy",
+      "tr": "Groovy script geliştirme",
+      "en": "Groovy scripting"
+    },
+    "iflow": {
+      "tag": "iFlow",
+      "tr": "Integration flow tasarımı ve geliştirme",
+      "en": "Integration flow design and development"
+    },
+    "mat": {
+      "tag": "Migration Assessment",
+      "tr": "Migration Assessment aracı ile PI/PO analizi",
+      "en": "PI/PO analysis with the Migration Assessment tool"
+    },
+    "btp": {
+      "tag": "BTP",
+      "tr": "BTP üzerinde özel geliştirmeler",
+      "en": "Custom developments on BTP"
+    },
+    "abapenv": {
+      "tag": "ABAP Environment",
+      "tr": "ABAP Environment üzerinde özel uygulama ve OData servisleri",
+      "en": "Custom apps and OData services on ABAP Environment"
+    },
+    "customlogic": {
+      "tag": "Custom Logic",
+      "tr": "Custom logic ve BAPI geliştirmeleri",
+      "en": "Custom logic and BAPI development"
+    },
+    "cpi": {
+      "tag": "Integration Suite",
+      "tr": "Integration Suite entegrasyonu",
+      "en": "Integration Suite integration"
+    },
+    "alv": {
+      "tag": "ALV",
+      "tr": "ALV raporları",
+      "en": "ALV reports"
+    },
+    "oop": {
+      "tag": "ABAP OO",
+      "tr": "Nesne yönelimli ABAP programlama",
+      "en": "Object-oriented ABAP"
+    },
+    "perf": {
+      "tag": "Performance",
+      "tr": "Performans testleri ve iyileştirmeleri",
+      "en": "Performance testing and tuning"
+    },
+    "smartforms": {
+      "tag": "Smartforms",
+      "tr": "Smartforms çıktıları",
+      "en": "Smartforms output"
+    },
+    "batch": {
+      "tag": "Batch Input",
+      "tr": "Batch input veri aktarımları",
+      "en": "Batch input data transfers"
+    },
+    "enh": {
+      "tag": "BAdI · BAPI · User Exit",
+      "tr": "BAdI, BAPI ve user exit geliştirmeleri",
+      "en": "BAdI, BAPI and user-exit enhancements"
+    },
+    "ddic": {
+      "tag": "DDIC",
+      "tr": "Veritabanı tabloları",
+      "en": "Database tables"
+    },
+    "ws": {
+      "tag": "Web Service",
+      "tr": "Web servisleri",
+      "en": "Web services"
+    },
+    "restsoap": {
+      "tag": "REST · SOAP",
+      "tr": "REST ve SOAP servisleri",
+      "en": "REST and SOAP services"
+    },
+    "stdapi": {
+      "tag": "Standard API",
+      "tr": "Standart API ile REST ve SOAP servisleri",
+      "en": "REST and SOAP services with standard APIs"
+    }
+  },
+  "projects": [
+    {
+      "slug": "tpao",
+      "client": "TPAO",
+      "clientFull": "Türkiye Petrolleri Anonim Ortaklığı",
+      "sector": "oil",
+      "months": 12,
+      "tracks": [
+        "abap",
+        "pipo"
+      ],
+      "works": [
+        "sftp",
+        "rest",
+        "soap",
+        "java",
+        "xslt"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA Public Cloud uygulama projesi",
+        "en": "SAP S/4HANA Public Cloud implementation"
+      },
+      "featured": 2,
+      "title": {
+        "tr": "S/4HANA Public Cloud için ABAP ve PI/PO entegrasyonları",
+        "en": "ABAP and PI/PO integrations for S/4HANA Public Cloud"
+      },
+      "summary": {
+        "tr": "Türkiye Petrolleri’nin S/4HANA Public Cloud geçişinde ABAP geliştirme ile birlikte PI/PO üzerinden SFTP, REST ve SOAP entegrasyonları, Java ve XSLT mapping.",
+        "en": "ABAP development alongside SFTP, REST and SOAP integrations over PI/PO, with Java and XSLT mappings, for Turkish Petroleum’s move to S/4HANA Public Cloud."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "Public Cloud",
+          "kind": "sap"
+        },
+        {
+          "label": "PI/PO",
+          "sub": "Java · XSLT",
+          "kind": "mw"
+        },
+        {
+          "label": "External systems",
+          "sub": "REST · SOAP · SFTP",
+          "kind": "ext"
+        }
+      ]
+    },
+    {
+      "slug": "milangaz",
+      "client": "Milangaz",
+      "sector": "oil",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "sftp",
+        "rest",
+        "soap",
+        "java",
+        "xslt"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA ve mobil projesi",
+        "en": "SAP S/4HANA and mobile project"
+      }
+    },
+    {
+      "slug": "iett",
+      "client": "İETT",
+      "sector": "transport",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "sftp",
+        "rest",
+        "soap",
+        "java",
+        "xslt",
+        "jdbc"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA brownfield upgrade",
+        "en": "SAP S/4HANA brownfield upgrade"
+      }
+    },
+    {
+      "slug": "togg",
+      "client": "TOGG",
+      "clientFull": "Türkiye’nin Otomobili Girişim Grubu",
+      "sector": "auto",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "odataprov"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA TM projesi",
+        "en": "SAP S/4HANA TM project"
+      },
+      "featured": 3,
+      "title": {
+        "tr": "S/4HANA Transportation Management için OData Provisioning",
+        "en": "OData Provisioning for S/4HANA Transportation Management"
+      },
+      "summary": {
+        "tr": "TOGG’un S/4HANA TM projesinde, lojistik süreçlerine ait servislerin PI/PO OData Provisioning ile dış tüketicilere açılması.",
+        "en": "Exposing logistics services to consumers through PI/PO OData Provisioning in TOGG’s S/4HANA TM project."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "TM",
+          "kind": "sap"
+        },
+        {
+          "label": "PI/PO",
+          "sub": "OData Provisioning",
+          "kind": "mw"
+        },
+        {
+          "label": "Consumers",
+          "sub": "OData",
+          "kind": "ext"
+        }
+      ]
+    },
+    {
+      "slug": "tat",
+      "client": "TAT",
+      "sector": "food",
+      "months": 2,
+      "tracks": [
+        "pipo",
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "sftp",
+        "file",
+        "java",
+        "udf",
+        "rfc",
+        "mat",
+        "groovy"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA",
+        "en": "SAP S/4HANA"
+      }
+    },
+    {
+      "slug": "guzel-enerji",
+      "client": "Güzel Enerji",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA RISE",
+        "en": "SAP S/4HANA RISE"
+      }
+    },
+    {
+      "slug": "shell",
+      "client": "Shell",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA RISE",
+        "en": "SAP S/4HANA RISE"
+      },
+      "featured": 1,
+      "title": {
+        "tr": "SAP S/4HANA RISE için Integration Suite entegrasyonları",
+        "en": "Integration Suite integrations for SAP S/4HANA RISE"
+      },
+      "summary": {
+        "tr": "Shell’in S/4HANA RISE projesinde 12 ay boyunca SAP Integration Suite üzerinde REST ve SOAP entegrasyonları, Groovy script ve integration flow geliştirme.",
+        "en": "Twelve months of REST and SOAP integrations, Groovy scripting and integration flow development on SAP Integration Suite for Shell’s S/4HANA RISE project."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "RISE",
+          "kind": "sap"
+        },
+        {
+          "label": "Integration Suite",
+          "sub": "iFlow · Groovy",
+          "kind": "mw"
+        },
+        {
+          "label": "External systems",
+          "sub": "REST · SOAP",
+          "kind": "ext"
+        }
+      ]
+    },
+    {
+      "slug": "beymen",
+      "client": "Beymen",
+      "sector": "retail",
+      "months": 2,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA RISE",
+        "en": "SAP S/4HANA RISE"
+      }
+    },
+    {
+      "slug": "demiroren",
+      "client": "Demirören",
+      "sector": "media",
+      "months": 2,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA Public Cloud",
+        "en": "SAP S/4HANA Public Cloud"
+      }
+    },
+    {
+      "slug": "alpet",
+      "client": "Alpet",
+      "sector": "energy",
+      "months": 3,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA RISE",
+        "en": "SAP S/4HANA RISE"
+      }
+    },
+    {
+      "slug": "kardemir",
+      "client": "Kardemir",
+      "sector": "steel",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "java",
+        "xslt"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA",
+        "en": "SAP S/4HANA"
+      }
+    },
+    {
+      "slug": "igdas",
+      "client": "İGDAŞ",
+      "sector": "energy",
+      "months": 6,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "java",
+        "xslt"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA",
+        "en": "SAP S/4HANA"
+      }
+    },
+    {
+      "slug": "aktor",
+      "client": "Aktor",
+      "sector": "energy",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "java",
+        "xslt"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA",
+        "en": "SAP S/4HANA"
+      }
+    },
+    {
+      "slug": "erdemir",
+      "client": "Erdemir",
+      "sector": "steel",
+      "months": 3,
+      "tracks": [
+        "pipo"
+      ],
+      "works": [
+        "sftp",
+        "rest",
+        "soap",
+        "java",
+        "xslt",
+        "jdbc"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA brownfield upgrade",
+        "en": "SAP S/4HANA brownfield upgrade"
+      },
+      "featured": 4,
+      "title": {
+        "tr": "S/4HANA brownfield upgrade’de PI dual stack entegrasyonları",
+        "en": "PI dual-stack integrations in an S/4HANA brownfield upgrade"
+      },
+      "summary": {
+        "tr": "Erdemir’in S/4HANA brownfield upgrade projesinde PI dual stack üzerinde SFTP, veritabanı, REST ve SOAP entegrasyonları; Java ve XSLT mapping.",
+        "en": "SFTP, database, REST and SOAP integrations with Java and XSLT mappings on PI dual stack for Erdemir’s S/4HANA brownfield upgrade."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "Brownfield",
+          "kind": "sap"
+        },
+        {
+          "label": "PI Dual Stack",
+          "sub": "Java · XSLT",
+          "kind": "mw"
+        },
+        {
+          "label": "External systems",
+          "sub": "SFTP · JDBC · REST",
+          "kind": "ext"
+        }
+      ]
+    },
+    {
+      "slug": "zes",
+      "client": "ZES",
+      "sector": "energy",
+      "months": 2,
+      "tracks": [
+        "cpi"
+      ],
+      "works": [
+        "rest",
+        "soap",
+        "odata",
+        "groovy",
+        "iflow"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA RISE",
+        "en": "SAP S/4HANA RISE"
+      }
+    },
+    {
+      "slug": "zes-italya",
+      "client": "ZES İtalya",
+      "sector": "energy",
+      "months": 6,
+      "tracks": [
+        "abap",
+        "cpi"
+      ],
+      "works": [
+        "btp",
+        "cpi",
+        "customlogic",
+        "abapenv"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA Public Cloud uygulama projesi",
+        "en": "SAP S/4HANA Public Cloud implementation"
+      },
+      "featured": 6,
+      "title": {
+        "tr": "İtalya’da Public Cloud için BTP ABAP Environment geliştirmeleri",
+        "en": "BTP ABAP Environment development for Public Cloud in Italy"
+      },
+      "summary": {
+        "tr": "ZES’in İtalya’daki S/4HANA Public Cloud projesinde BTP ABAP Environment üzerinde özel uygulama ve OData servisleri, custom logic ve Integration Suite entegrasyonu.",
+        "en": "Custom apps and OData services on BTP ABAP Environment, custom logic and Integration Suite integration for ZES’s S/4HANA Public Cloud project in Italy."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "Public Cloud",
+          "kind": "sap"
+        },
+        {
+          "label": "BTP",
+          "sub": "ABAP Environment",
+          "kind": "sap"
+        },
+        {
+          "label": "Integration Suite",
+          "sub": "iFlow",
+          "kind": "mw"
+        }
+      ]
+    },
+    {
+      "slug": "trakya-elektrik-dagitim",
+      "client": "Trakya Elektrik Dağıtım",
+      "sector": "energy",
+      "months": 36,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "alv",
+        "oop",
+        "perf",
+        "smartforms",
+        "batch",
+        "enh",
+        "ws"
+      ],
+      "scope": {
+        "tr": "SAP IS-U uygulama projesi",
+        "en": "SAP IS-U implementation"
+      }
+    },
+    {
+      "slug": "trakya-elektrik-perakende",
+      "client": "Trakya Elektrik Perakende",
+      "sector": "energy",
+      "months": 36,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "alv",
+        "oop",
+        "perf",
+        "smartforms",
+        "ddic",
+        "batch",
+        "enh",
+        "ws"
+      ],
+      "scope": {
+        "tr": "SAP IS-U uygulama projesi",
+        "en": "SAP IS-U implementation"
+      }
+    },
+    {
+      "slug": "sakarya-elektrik",
+      "client": "Sakarya Elektrik Dağıtım",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "alv",
+        "oop",
+        "perf",
+        "enh",
+        "ddic"
+      ],
+      "scope": {
+        "tr": "Yazılım destek",
+        "en": "Software support"
+      }
+    },
+    {
+      "slug": "icdas",
+      "client": "İÇDAŞ",
+      "sector": "steelEnergy",
+      "months": 2,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "alv",
+        "oop",
+        "perf",
+        "enh",
+        "ddic"
+      ],
+      "scope": {
+        "tr": "Yazılım destek",
+        "en": "Software support"
+      }
+    },
+    {
+      "slug": "yesilirmak-dagitim",
+      "client": "Yeşilırmak Elektrik Dağıtım",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "oop",
+        "perf",
+        "alv",
+        "ddic",
+        "enh",
+        "ws"
+      ],
+      "scope": {
+        "tr": "SAP FI-CA ve PTT entegrasyonu",
+        "en": "SAP FI-CA and PTT integration"
+      }
+    },
+    {
+      "slug": "trakya-epias",
+      "client": "Trakya Elektrik Perakende",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh",
+        "ddic"
+      ],
+      "scope": {
+        "tr": "SAP – EPİAŞ entegrasyonu",
+        "en": "SAP – EPİAŞ integration"
+      }
+    },
+    {
+      "slug": "boyteks",
+      "client": "Boyteks",
+      "sector": "textile",
+      "months": 6,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP SD uygulama projesi",
+        "en": "SAP SD implementation"
+      }
+    },
+    {
+      "slug": "ic-toptan",
+      "client": "IC Toptan",
+      "sector": "construction",
+      "months": 3,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP ERP",
+        "en": "SAP ERP"
+      }
+    },
+    {
+      "slug": "kale-nakliyat",
+      "client": "Kale Nakliyat",
+      "sector": "logistics",
+      "months": 6,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv"
+      ],
+      "scope": {
+        "tr": "SAP TM uygulama projesi",
+        "en": "SAP TM implementation"
+      }
+    },
+    {
+      "slug": "corumgaz",
+      "client": "Çorumgaz",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP IS-U projesi",
+        "en": "SAP IS-U project"
+      }
+    },
+    {
+      "slug": "kargaz",
+      "client": "Kargaz",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP IS-U projesi",
+        "en": "SAP IS-U project"
+      }
+    },
+    {
+      "slug": "surmeligaz",
+      "client": "Sürmeligaz",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP IS-U projesi",
+        "en": "SAP IS-U project"
+      }
+    },
+    {
+      "slug": "enerya",
+      "client": "Enerya",
+      "sector": "energy",
+      "months": 12,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP IS-U projesi",
+        "en": "SAP IS-U project"
+      }
+    },
+    {
+      "slug": "petrol-ofisi",
+      "client": "Petrol Ofisi",
+      "sector": "oil",
+      "months": 6,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "restsoap",
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA uygulama projesi",
+        "en": "SAP S/4HANA implementation"
+      },
+      "featured": 5,
+      "title": {
+        "tr": "S/4HANA uygulama projesinde ABAP geliştirme",
+        "en": "ABAP development for an S/4HANA implementation"
+      },
+      "summary": {
+        "tr": "Petrol Ofisi’nin S/4HANA uygulama projesinde REST ve SOAP servisleri, nesne yönelimli ABAP, ALV raporları ve BAdI, BAPI, user exit geliştirmeleri.",
+        "en": "REST and SOAP services, object-oriented ABAP, ALV reports and BAdI, BAPI and user-exit enhancements for Petrol Ofisi’s S/4HANA implementation."
+      },
+      "flow": [
+        {
+          "label": "S/4HANA",
+          "sub": "Standard",
+          "kind": "sap"
+        },
+        {
+          "label": "Custom ABAP",
+          "sub": "BAdI · BAPI",
+          "kind": "sap"
+        },
+        {
+          "label": "Services",
+          "sub": "REST · SOAP",
+          "kind": "ext"
+        }
+      ]
+    },
+    {
+      "slug": "yesilirmak-perakende",
+      "client": "Yeşilırmak Elektrik Perakende",
+      "sector": "energy",
+      "months": 3,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "oop",
+        "alv",
+        "enh"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA uygulama projesi",
+        "en": "SAP S/4HANA implementation"
+      }
+    },
+    {
+      "slug": "osmangazi-elektrik",
+      "client": "Osmangazi Elektrik Perakende",
+      "sector": "energy",
+      "months": 3,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "oop",
+        "alv"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA uygulama projesi",
+        "en": "SAP S/4HANA implementation"
+      }
+    },
+    {
+      "slug": "sistem-aluminyum",
+      "client": "Sistem Alüminyum",
+      "sector": "aluminium",
+      "months": 1,
+      "tracks": [
+        "abap"
+      ],
+      "works": [
+        "stdapi"
+      ],
+      "scope": {
+        "tr": "SAP S/4HANA uygulama projesi",
+        "en": "SAP S/4HANA implementation"
+      }
+    }
+  ],
+  "otherProjects": [
+    {
+      "client": "Zorlu Elektrik",
+      "scope": "SAP IS-U · ABAP"
+    },
+    {
+      "client": "OEDAŞ",
+      "scope": "SAP MM · ABAP"
+    },
+    {
+      "client": "Enerya",
+      "scope": "SAP IS-U · ABAP"
+    },
+    {
+      "client": "Asaş",
+      "scope": "SAP MM · ABAP"
+    },
+    {
+      "client": "Kosova",
+      "scope": "S/4HANA RISE MM · ABAP"
+    }
+  ],
+  "ui": {
+    "nav": {
+      "projects": {
+        "tr": "Projeler",
+        "en": "Projects"
+      },
+      "expertise": {
+        "tr": "Uzmanlık",
+        "en": "Expertise"
+      },
+      "experience": {
+        "tr": "Deneyim",
+        "en": "Experience"
+      },
+      "contact": {
+        "tr": "İletişim",
+        "en": "Contact"
+      }
+    },
+    "hero": {
+      "kicker": {
+        "tr": "Portfolyo — 2026",
+        "en": "Portfolio — 2026"
+      },
+      "role": {
+        "tr": "Rol",
+        "en": "Role"
+      },
+      "company": {
+        "tr": "Şirket",
+        "en": "Company"
+      },
+      "location": {
+        "tr": "Konum",
+        "en": "Location"
+      },
+      "status": {
+        "tr": "",
+        "en": ""
+      },
+      "ctaProjects": {
+        "tr": "Projeleri incele",
+        "en": "View projects"
+      },
+      "ctaCv": {
+        "tr": "CV indir",
+        "en": "Download CV"
+      },
+      "figure": {
+        "tr": "Şek. 01 — Portre",
+        "en": "Fig. 01 — Portrait"
+      }
+    },
+    "sections": {
+      "projects": {
+        "tr": "Projeler",
+        "en": "Projects"
+      },
+      "projectsNote": {
+        "tr": "Enerji, akaryakıt, otomotiv, demir-çelik ve perakende sektörlerinde kurumsal SAP projeleri.",
+        "en": "Enterprise SAP projects across energy, oil, automotive, steel and retail."
+      },
+      "featured": {
+        "tr": "Öne çıkanlar",
+        "en": "Featured"
+      },
+      "clients": {
+        "tr": "Çalıştığı şirketlerden bazıları",
+        "en": "Selected clients"
+      },
+      "index": {
+        "tr": "Tüm projeler",
+        "en": "All projects"
+      },
+      "all": {
+        "tr": "Tümü",
+        "en": "All"
+      },
+      "other": {
+        "tr": "Diğer SAP deneyimleri",
+        "en": "Other SAP experience"
+      },
+      "expertise": {
+        "tr": "Uzmanlık",
+        "en": "Expertise"
+      },
+      "expertiseNote": {
+        "tr": "ABAP çekirdeğinden bulut entegrasyonuna, aynı ekip içinde uçtan uca.",
+        "en": "From ABAP core to cloud integration, end to end within one team."
+      },
+      "experience": {
+        "tr": "Deneyim",
+        "en": "Experience"
+      },
+      "certs": {
+        "tr": "Sertifikalar",
+        "en": "Certifications"
+      },
+      "education": {
+        "tr": "Eğitim",
+        "en": "Education"
+      },
+      "languages": {
+        "tr": "Diller",
+        "en": "Languages"
+      },
+      "contact": {
+        "tr": "İletişim",
+        "en": "Contact"
+      }
+    },
+    "project": {
+      "back": {
+        "tr": "Projeler",
+        "en": "Projects"
+      },
+      "scope": {
+        "tr": "Kapsam",
+        "en": "Scope"
+      },
+      "works": {
+        "tr": "Yapılan çalışmalar",
+        "en": "Work done"
+      },
+      "architecture": {
+        "tr": "Mimari",
+        "en": "Architecture"
+      },
+      "context": {
+        "tr": "Bağlam",
+        "en": "Context"
+      },
+      "outcome": {
+        "tr": "Sonuç",
+        "en": "Outcome"
+      },
+      "client": {
+        "tr": "Müşteri",
+        "en": "Client"
+      },
+      "role": {
+        "tr": "Rol",
+        "en": "Role"
+      },
+      "duration": {
+        "tr": "Süre",
+        "en": "Duration"
+      },
+      "sector": {
+        "tr": "Sektör",
+        "en": "Sector"
+      },
+      "platform": {
+        "tr": "Platform",
+        "en": "Platform"
+      },
+      "stack": {
+        "tr": "Teknolojiler",
+        "en": "Stack"
+      },
+      "next": {
+        "tr": "Sonraki proje",
+        "en": "Next project"
+      },
+      "code": {
+        "tr": "Kod",
+        "en": "Code"
+      },
+      "more": {
+        "tr": "Vaka çalışması",
+        "en": "Case study"
+      },
+      "consultant": {
+        "tr": "danışmanı",
+        "en": "consultant"
+      },
+      "legendSap": {
+        "tr": "SAP sistemi",
+        "en": "SAP system"
+      },
+      "legendMw": {
+        "tr": "Entegrasyon katmanı",
+        "en": "Integration layer"
+      },
+      "legendExt": {
+        "tr": "Dış sistem",
+        "en": "External system"
+      }
+    },
+    "certs": {
+      "issued": {
+        "tr": "Veriliş",
+        "en": "Issued"
+      },
+      "verify": {
+        "tr": "Doğrula",
+        "en": "Verify"
+      }
+    },
+    "misc": {
+      "present": {
+        "tr": "Günümüz",
+        "en": "Present"
+      },
+      "yr": {
+        "tr": "yıl",
+        "en": "yr"
+      },
+      "mo": {
+        "tr": "ay",
+        "en": "mo"
+      },
+      "notFound": {
+        "tr": "Proje bulunamadı.",
+        "en": "Project not found."
+      },
+      "top": {
+        "tr": "Başa dön",
+        "en": "Back to top"
+      },
+      "moreClients": {
+        "tr": "şirket daha",
+        "en": "more"
+      },
+      "updated": {
+        "tr": "Son güncelleme",
+        "en": "Last updated"
+      }
+    }
+  }
+}
