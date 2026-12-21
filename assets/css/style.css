@@ -644,6 +644,7 @@ button.btn { background: transparent; color: inherit; cursor: pointer; }
 /* ---------- tablet ---------- */
 @media (max-width: 1080px) {
   .logos { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .logos__more { grid-column: span 2; }
   .index-cols, .row { grid-template-columns: 56px 180px 1fr 64px 22px; }
   .row__stack, .index-cols span:nth-child(4) { display: none; }
   .xp { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
@@ -686,15 +687,18 @@ button.btn { background: transparent; color: inherit; cursor: pointer; }
   body { font-size: 16px; }
   .index-cols { display: none; }
   .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .logos__more { grid-column: auto; }
   .hero__side { grid-template-columns: minmax(0, 118px) minmax(0, 1fr); gap: 14px; }
   .hero__fig figcaption { display: none; }
   .hero__side .stat { padding: 10px 0 8px 12px; }
   .hero__side .stat strong { font-size: 1.9rem; }
   .hero__side .stat span { font-size: 0.6rem; }
-  .hero__clients { order: 1; margin-top: 24px; }
-  .hero__pitch { order: 2; }
-  .hero__meta { order: 3; }
-  .hero .actions { order: 4; }
+  .hero .actions { order: 1; width: 100%; margin-top: 22px; }
+  .hero .actions .btn { flex: 1 1 0; justify-content: center; white-space: nowrap; }
+  .hero .actions .btn:first-child { flex-basis: 100%; }
+  .hero__clients { order: 2; margin-top: 28px; }
+  .hero__pitch { order: 3; }
+  .hero__meta { order: 4; }
   .logos__item, .logos__more { height: 60px; }
   .hero__clients > .mono { text-align: center; }
   .feats { grid-template-columns: 1fr; }
