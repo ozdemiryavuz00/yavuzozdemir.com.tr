@@ -145,7 +145,7 @@ h1, h2, h3, p, dl, dd, figure { margin: 0; }
 .hero { padding-top: clamp(32px, 4vw, 64px); }
 .hero__main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(260px, 27vw, 380px);
+  grid-template-columns: minmax(0, 1fr) clamp(210px, 17vw, 240px);
   gap: clamp(32px, 6vw, 96px);
   align-items: start;
 }
@@ -655,7 +655,7 @@ button.btn { background: transparent; color: inherit; cursor: pointer; }
   .top__in { grid-template-columns: 1fr auto; }
   .top__nav { display: none; }
   .hero__main { grid-template-columns: 1fr; }
-  .hero__side { order: -1; display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); align-items: end; gap: 20px; }
+  .hero__side { order: -1; display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); align-items: end; gap: 20px; }
   .hero__text { align-items: center; text-align: center; }
   .hero__pitch { margin-inline: auto; }
   .hero__meta, .hero .actions { justify-content: center; }
