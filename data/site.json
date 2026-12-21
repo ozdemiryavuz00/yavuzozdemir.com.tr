@@ -27,7 +27,7 @@
       "tr": "Takım Lideri",
       "en": "Team Lead"
     },
-    "company": "GoLive Yazılım A.Ş.",
+    "company": "GoLive Yazılım",
     "location": {
       "tr": "İstanbul · Hibrit",
       "en": "Istanbul · Hybrid"
@@ -177,7 +177,7 @@
         "en": "English"
       },
       "level": {
-        "tr": "Upper Intermediate",
+        "tr": "Orta üstü",
         "en": "Upper Intermediate"
       }
     }
@@ -1353,10 +1353,6 @@
         "tr": "Rol",
         "en": "Role"
       },
-      "company": {
-        "tr": "Şirket",
-        "en": "Company"
-      },
       "location": {
         "tr": "Konum",
         "en": "Location"
@@ -1392,7 +1388,7 @@
         "en": "Featured"
       },
       "clients": {
-        "tr": "Çalıştığı şirketlerden bazıları",
+        "tr": "Proje yaptığım müşteriler",
         "en": "Selected clients"
       },
       "index": {
@@ -1544,6 +1540,10 @@
       "top": {
         "tr": "Başa dön",
         "en": "Back to top"
+      },
+      "showAll": {
+        "tr": "Tümünü göster",
+        "en": "Show all"
       },
       "moreClients": {
         "tr": "şirket daha",

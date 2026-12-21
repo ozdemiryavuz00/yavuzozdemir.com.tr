@@ -59,6 +59,8 @@
   };
   let lang = pickLang();
   let filter = 'all';
+  const LIST_LIMIT = 10; // proje listesinde ilk görünen satır sayısı
+  let showAll = false;
   const t = (v) => (v && typeof v === 'object' ? v[lang] : v ?? '');
   const dig = (obj, key) => key.split('.').reduce((o, k) => o && o[k], obj);
 
@@ -154,7 +156,7 @@
     );
     set(
       '#index',
-      list
+      (showAll ? list : list.slice(0, LIST_LIMIT))
         .map(
           (p) => `
         <li><a class="row" href="${caseUrl(p)}"${S.logos[p.client] ? ` data-logo="${esc(S.logos[p.client])}"` : ''}>
@@ -168,13 +170,15 @@
         )
         .join('')
     );
+    const more = $('#index-more');
+    more.hidden = showAll || list.length <= LIST_LIMIT;
+    more.innerHTML = `<span>${esc(t(U.misc.showAll))} (${list.length})</span>`;
   }
 
   function renderHome() {
     const P = S.profile;
-    $('#headline').innerHTML = `<span lang="en">${esc(t(P.headline))}</span> — ${esc(t(P.title))}`;
-    $('#spec-company').textContent = P.company;
-    $('#meta-company').hidden = !M.showCompanyInHero;
+    $('#role').innerHTML = `<b>${esc(t(P.title))}</b>${M.showCompanyInHero ? ` · ${esc(P.company)}` : ''}`;
+    $('#headline').textContent = t(P.headline);
     $('#spec-location').textContent = t(P.location);
     $('#pitch').textContent = t(P.pitch);
     $('#status').hidden = !P.openToWork;
@@ -452,6 +456,15 @@
       render();
     })
   );
+
+  const moreBtn = $('#index-more');
+  if (moreBtn)
+    moreBtn.addEventListener('click', () => {
+      showAll = true;
+      renderIndex();
+      // düğme kayboluyor: klavye odağını yeni açılan ilk satıra taşı
+      document.querySelectorAll('#index .row')[LIST_LIMIT]?.focus({ preventScroll: true });
+    });
 
   const filters = $('#filters');
   if (filters)
